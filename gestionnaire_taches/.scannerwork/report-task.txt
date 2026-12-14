@@ -1,0 +1,6 @@
+projectKey=Leopold_Test_CM
+serverUrl=https://sonar-castres.iut-tlse3.fr
+serverVersion=25.9.0.112764
+dashboardUrl=https://sonar-castres.iut-tlse3.fr/dashboard?id=Leopold_Test_CM
+ceTaskId=93727efb-7796-49ce-84b4-7957602f2a2a
+ceTaskUrl=https://sonar-castres.iut-tlse3.fr/api/ce/task?id=93727efb-7796-49ce-84b4-7957602f2a2a

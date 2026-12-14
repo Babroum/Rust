@@ -1,0 +1,10 @@
+[
+  {
+    "texte": "Faire les courses",
+    "terminee": false
+  },
+  {
+    "texte": "Faire à manger",
+    "terminee": true
+  }
+]
